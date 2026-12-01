@@ -2218,7 +2218,6 @@ PRODUCT_PACKAGES += \
     libdiagjni \
     libdigital-dimming \
     libdisp-aba \
-    libdisplayconfig.qti \
     libdisplaydebug \
     libdisplayfeature \
     libdisplayfeatureservice \
@@ -2252,10 +2251,6 @@ PRODUCT_PACKAGES += \
     libgnsspps \
     libgps.utils \
     libgpt \
-    libgpu_tonemapper \
-    libgralloc.qti \
-    libgralloccore \
-    libgrallocutils \
     libgsl \
     libhdcp1prov \
     libhdcp2p2prov \
@@ -2267,7 +2262,6 @@ PRODUCT_PACKAGES += \
     libhdrdynamic \
     libhdrdynamicootf \
     libhdrvivid \
-    libhistogram \
     libhme \
     libhta_hexagon_runtime_qnn \
     libhta_hexagon_runtime_snpe \
@@ -2324,7 +2318,6 @@ PRODUCT_PACKAGES += \
     liblx-ar_util \
     liblx-osal \
     libmapdata_api \
-    libmapperutils \
     libmcs \
     libmctfengine_stub \
     libmdmdetect \
@@ -2461,14 +2454,12 @@ PRODUCT_PACKAGES += \
     libqcrildataaidl \
     libqcrildatactl \
     libqcrildataqos \
-    libqdMetaData \
     libqdcm-algo \
     libqdcm-json-mode-parser \
     libqdcm-mode-parser \
     libqdi \
     libqdp \
     libqdpr \
-    libqdutils \
     libqesdk2_0 \
     libqesdk_manager \
     libqesdoem_query_sys \
@@ -2494,7 +2485,6 @@ PRODUCT_PACKAGES += \
     libqrtrclient \
     libqseed3 \
     libqsegnet \
-    libqservice \
     libqsh \
     libqsh_ble_pb \
     libqshcamera \
