@@ -1791,7 +1791,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/vendor/libnfc-nxp_RF.conf:$(TARGET_COPY_OUT_VENDOR)/libnfc-nxp_RF.conf
 
 PRODUCT_PACKAGES += \
+    libcamera_algoup_jni.xiaomi \
+    libcamera_mianode_jni.xiaomi \
+    libmicampostproc_client \
     vendor.qti.diaghal-V1-ndk \
+    vendor.xiaomi.hardware.campostproc@1.0 \
     android.hardware.bluetooth.audio-impl_prebuilt \
     btaudio_offload_if \
     com.mi.node.fd \
@@ -3051,6 +3055,7 @@ PRODUCT_PACKAGES += \
     odm_lib_rfsa_adsp_libmialgo_mc_bokeh_cdsp_skel_so \
     odm_lib_rfsa_adsp_libmialgo_tracker_cdsp_skel_so \
     com.google.android.widevine.nonupdatable \
+    MiuiCamera \
     CACertService \
     CneApp \
     IWlanService \
