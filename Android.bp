@@ -22408,6 +22408,12 @@ android_app_import {
 }
 
 dex_import {
+	name: "WfdCommon",
+	owner: "xiaomi",
+	jars: ["proprietary/system/framework/WfdCommon.jar"],
+}
+
+dex_import {
 	name: "androidx.camera.extensions.impl",
 	owner: "xiaomi",
 	jars: ["proprietary/vendor/framework/androidx.camera.extensions.impl.jar"],
@@ -22433,13 +22439,6 @@ dex_import {
 	owner: "xiaomi",
 	jars: ["proprietary/product/framework/uimservicelibrary.jar"],
 	product_specific: true,
-}
-
-dex_import {
-	name: "WfdCommon",
-	owner: "xiaomi",
-	jars: ["proprietary/system_ext/framework/WfdCommon.jar"],
-	system_ext_specific: true,
 }
 
 dex_import {
