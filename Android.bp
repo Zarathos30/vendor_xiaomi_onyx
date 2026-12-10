@@ -3981,24 +3981,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "vendor.qti.hardware.soter-impl",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/hw/vendor.qti.hardware.soter-impl.so"],
-			shared_libs: ["libhwbinder", "libutils", "libcutils", "libcrypto", "libbase", "liblog", "libQSEEComAPI", "vendor.qti.hardware.soter-V1-ndk", "libbinder_ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	relative_install_path: "hw",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "vulkan.adreno",
 	owner: "xiaomi",
 	strip: {
@@ -16933,23 +16915,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "vendor.qti.hardware.soter-V1-ndk",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.soter-V1-ndk.so"],
-			shared_libs: ["libbinder_ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "vendor.qti.hardware.trustedui-V1-ndk",
 	owner: "xiaomi",
 	strip: {
@@ -23049,15 +23014,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-	name: "vendor.qti.hardware.soter-service.xml",
-	owner: "xiaomi",
-	src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.soter-service.xml",
-	filename_from_src: true,
-	sub_dir: "vintf/manifest",
-	soc_specific: true,
-}
-
-prebuilt_etc_xml {
 	name: "vendor.qti.hardware.trustedui-aidl-service.xml",
 	owner: "xiaomi",
 	src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.trustedui-aidl-service.xml",
@@ -23244,23 +23200,6 @@ prebuilt_etc_xml {
 	filename_from_src: true,
 	sub_dir: "vintf/manifest",
 	device_specific: true,
-}
-
-cc_prebuilt_binary {
-	name: "SoterProvisioningTool",
-	owner: "xiaomi",
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/bin/SoterProvisioningTool"],
-			shared_libs: ["liblog", "libutils", "libhardware", "libhidlbase", "vendor.qti.hardware.soter-V1-ndk", "libbinder_ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	strip: {
-		none: true,
-	},
-	prefer: true,
-	soc_specific: true,
 }
 
 cc_prebuilt_binary {
@@ -23758,24 +23697,6 @@ cc_prebuilt_binary {
 		android_arm64: {
 			srcs: ["proprietary/vendor/bin/hw/vendor.qti.hardware.sensorscalibrate-service"],
 			shared_libs: ["liblog", "libcutils", "libhardware", "libbase", "libutils", "libsensorcal", "libbinder_ndk", "vendor.qti.hardware.sensorscalibrate-V1-ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	strip: {
-		none: true,
-	},
-	prefer: true,
-	relative_install_path: "hw",
-	soc_specific: true,
-}
-
-cc_prebuilt_binary {
-	name: "vendor.qti.hardware.soter-service",
-	owner: "xiaomi",
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/bin/hw/vendor.qti.hardware.soter-service"],
-			shared_libs: ["liblog", "libbase", "libutils", "libbinder_ndk", "vendor.qti.hardware.soter-V1-ndk", "vendor.qti.hardware.soter-impl", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -24660,23 +24581,6 @@ sh_binary {
 	owner: "xiaomi",
 	src: "proprietary/vendor/bin/vendor.qti.diag.sh",
 	filename: "vendor.qti.diag.sh",
-	soc_specific: true,
-}
-
-cc_prebuilt_binary {
-	name: "vendor.qti.hardware.soter-provision",
-	owner: "xiaomi",
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/bin/vendor.qti.hardware.soter-provision"],
-			shared_libs: ["liblog", "libutils", "libhardware", "libhidlbase", "vendor.qti.hardware.soter-V1-ndk", "libbinder_ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	strip: {
-		none: true,
-	},
-	prefer: true,
 	soc_specific: true,
 }
 
