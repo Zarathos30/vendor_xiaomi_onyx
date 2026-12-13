@@ -23,7 +23,6 @@ $(call add-radio-file-sha1-checked,radio/keymaster.img,2d27ae41fab40c6151f16fbb1
 $(call add-radio-file-sha1-checked,radio/modem.img,4171a6f9c8f2f67fbdb34b66509c72eb29fa3cf8)
 $(call add-radio-file-sha1-checked,radio/modemfirmware.img,401a6ebe81f8e46022f0970e0fc63e1ddd3b83c1)
 $(call add-radio-file-sha1-checked,radio/multiimgqti.img,2a5602cdc130e2659af90d9b656a106a45dd8dd4)
-$(call add-radio-file-sha1-checked,radio/pvmfw.img,6c3185b44fb68974687af797556411a543df90e8)
 $(call add-radio-file-sha1-checked,radio/qupfw.img,3be5eecb9e54cdaf23c9b0717e38252af3054c28)
 $(call add-radio-file-sha1-checked,radio/shrm.img,a062cd421f0b23f6fd2cd326573ed02a9d19e891)
 $(call add-radio-file-sha1-checked,radio/soccp_dcd.img,7e51f44aa59ce2da50358c6c39c58552f33a86fe)

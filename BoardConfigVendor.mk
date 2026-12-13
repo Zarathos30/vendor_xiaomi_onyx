@@ -70,10 +70,6 @@ AB_OTA_PARTITIONS += multiimgqti
 BOARD_CUSTOMIMAGES_PARTITION_LIST += multiimgqti
 BOARD_MULTIIMGQTI_IMAGE_LIST += vendor/xiaomi/onyx/radio/multiimgqti.img
 
-AB_OTA_PARTITIONS += pvmfw
-BOARD_CUSTOMIMAGES_PARTITION_LIST += pvmfw
-BOARD_PVMFW_IMAGE_LIST += vendor/xiaomi/onyx/radio/pvmfw.img
-
 AB_OTA_PARTITIONS += qupfw
 BOARD_CUSTOMIMAGES_PARTITION_LIST += qupfw
 BOARD_QUPFW_IMAGE_LIST += vendor/xiaomi/onyx/radio/qupfw.img
