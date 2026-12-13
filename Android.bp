@@ -113,14 +113,14 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "android.media.audio.common.types-V6-ndk",
+	name: "android.media.audio.common.types-V6-ndk_prebuilt",
 	owner: "xiaomi",
 	strip: {
 		none: true,
 	},
 	target: {
 		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/android.media.audio.common.types-V6-ndk.so"],
+			srcs: ["proprietary/vendor/lib64/android.media.audio.common.types-V6-ndk_prebuilt.so"],
 			shared_libs: ["libbinder_ndk", "libc++", "libc", "libm", "libdl", ],
 		},
 	},

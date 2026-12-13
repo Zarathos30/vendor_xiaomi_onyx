@@ -1816,7 +1816,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.diaghal-V1-ndk \
     vendor.xiaomi.hardware.campostproc@1.0 \
     android.hardware.bluetooth.audio-impl_prebuilt \
-    android.media.audio.common.types-V6-ndk \
+    android.media.audio.common.types-V6-ndk_prebuilt \
     btaudio_offload_if \
     com.mi.node.fd \
     com.mi.node.miaihighlight \
