@@ -9754,7 +9754,7 @@ cc_prebuilt_library_shared {
 	target: {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/libmicamera_hal_policy.so"],
-			shared_libs: ["libcutils", "libutils", "liblog", "libcamera_metadata", "libsync", "libbase", "libhidlbase", "libhardware", "libui", "libgralloctypes", "libofflinedebugdata", "libcamlog", "libexif", "libjpeg", "libbinder", "libbinder_ndk", "vendor.xiaomi.hardware.aidlbgservice-V1-ndk", "vendor.xiaomi.hardware.aidlbgservice-V1-impl", "libcom.xiaomi.debug", "libcom.xiaomi.metadatautils", "libcom.xiaomi.signaltrigger", "libcom.xiaomi.eventcallback", "libcom.xiaomi.grallocutils", "libcom.xiaomi.attribute", "libcom.xiaomi.ecoenginemonitor", "libcom.xiaomi.sensorpolicy", "libcom.xiaomi.pluginutils", "libmicamera_hal_core", "libvndksupport", "android.hardware.graphics.allocator-V2-ndk", "libc++", "libc", "libm", "libdl", ],
+			shared_libs: ["libmicamera_uhdr_shim", "libcutils", "libutils", "liblog", "libcamera_metadata", "libsync", "libbase", "libhidlbase", "libhardware", "libui", "libgralloctypes", "libofflinedebugdata", "libcamlog", "libexif", "libjpeg", "libbinder", "libbinder_ndk", "vendor.xiaomi.hardware.aidlbgservice-V1-ndk", "vendor.xiaomi.hardware.aidlbgservice-V1-impl", "libcom.xiaomi.debug", "libcom.xiaomi.metadatautils", "libcom.xiaomi.signaltrigger", "libcom.xiaomi.eventcallback", "libcom.xiaomi.grallocutils", "libcom.xiaomi.attribute", "libcom.xiaomi.ecoenginemonitor", "libcom.xiaomi.sensorpolicy", "libcom.xiaomi.pluginutils", "libmicamera_hal_core", "libvndksupport", "android.hardware.graphics.allocator-V2-ndk", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
