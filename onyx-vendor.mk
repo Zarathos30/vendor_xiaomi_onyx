@@ -70,15 +70,13 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/SensePR_scene_configs.json:$(TARGET_COPY_OUT_ODM)/etc/camera/SensePR_scene_configs.json \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/TStools_default_param.json:$(TARGET_COPY_OUT_ODM)/etc/camera/TStools_default_param.json \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/Version.txt:$(TARGET_COPY_OUT_ODM)/etc/camera/Version.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_class_all.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_class_all.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_class_human.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_class_human.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_classify.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_classify.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_detect_1st.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_detect_1st.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_detect_2nd.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_detect_2nd.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_detect_3rd.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_detect_3rd.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_saliency.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_saliency.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_track_backbone.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_track_backbone.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_track_head.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/af_track_head.dlc \
+    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_class_all.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_class_all.minn \
+    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_class_human.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_class_human.minn \
+    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_classify.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_classify.minn \
+    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_detect_1st.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_detect_1st.minn \
+    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_detect_2nd.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_detect_2nd.minn \
+    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_detect_3rd.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_detect_3rd.minn \
+    vendor/xiaomi/onyx/proprietary/odm/etc/camera/af_saliency.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/af_saliency.minn \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/ailab_modules/body_classifier.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/ailab_modules/body_classifier.dlc \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/ailab_modules/body_landmarker.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/ailab_modules/body_landmarker.dlc \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/ailab_modules/eye_classifier.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/ailab_modules/eye_classifier.dlc \
@@ -108,6 +106,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/aivsModel_AFC2F49C:$(TARGET_COPY_OUT_ODM)/etc/camera/aivsModel_AFC2F49C \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/arcsoft_dynamicEV_config.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/arcsoft_dynamicEV_config.ini \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/arcsoft_turbohdr_dynamicEV_config.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/arcsoft_turbohdr_dynamicEV_config.ini \
+    vendor/xiaomi/onyx/proprietary/odm/etc/camera/auto_focus_stark_search.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/auto_focus_stark_search.minn \
+    vendor/xiaomi/onyx/proprietary/odm/etc/camera/auto_focus_stark_template.minn:$(TARGET_COPY_OUT_ODM)/etc/camera/auto_focus_stark_template.minn \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/beauty_config_cn.json:$(TARGET_COPY_OUT_ODM)/etc/camera/beauty_config_cn.json \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/beauty_config_cn_8g.json:$(TARGET_COPY_OUT_ODM)/etc/camera/beauty_config_cn_8g.json \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/beauty_config_gl.json:$(TARGET_COPY_OUT_ODM)/etc/camera/beauty_config_gl.json \
@@ -1260,7 +1260,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/system_ext/etc/sysconfig/qti_telephony_system_packages_config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_telephony_system_packages_config.xml \
     vendor/xiaomi/onyx/proprietary/system_ext/etc/sysconfig/qti_whitelist_system_ext.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_whitelist_system_ext.xml \
     vendor/xiaomi/onyx/proprietary/system_ext/etc/wfdconfigsink.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/wfdconfigsink.xml \
-    vendor/xiaomi/onyx/proprietary/vendor/data/model/seg_quantized.serialized.8750.pertensor_512_cls3r.bin:$(TARGET_COPY_OUT_VENDOR)/data/model/seg_quantized.serialized.8750.pertensor_512_cls3r.bin \
     vendor/xiaomi/onyx/proprietary/vendor/etc/ASR_binary/Whisper/libQnnHtpV79Skel.so:$(TARGET_COPY_OUT_VENDOR)/etc/ASR_binary/Whisper/libQnnHtpV79Skel.so \
     vendor/xiaomi/onyx/proprietary/vendor/etc/ASR_binary/Whisper/speech_float.eai:$(TARGET_COPY_OUT_VENDOR)/etc/ASR_binary/Whisper/speech_float.eai \
     vendor/xiaomi/onyx/proprietary/vendor/etc/acdbdata/haptics_data/click.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/click.pcm \
@@ -1323,7 +1322,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/vendor/etc/data/dsi_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/dsi_config.xml \
     vendor/xiaomi/onyx/proprietary/vendor/etc/data/nicm_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/nicm_config.xml \
     vendor/xiaomi/onyx/proprietary/vendor/etc/data/tlpd_oem_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/tlpd_oem_config.xml \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/decoder.serialized.8750.O3.bin:$(TARGET_COPY_OUT_VENDOR)/etc/decoder.serialized.8750.O3.bin \
     vendor/xiaomi/onyx/proprietary/vendor/etc/default-permissions/com.qualcomm.qti.cne.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default-permissions/com.qualcomm.qti.cne.xml \
     vendor/xiaomi/onyx/proprietary/vendor/etc/display/DPU1010.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU1010.xml \
     vendor/xiaomi/onyx/proprietary/vendor/etc/display/DPU10__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU10__.xml \
@@ -1334,21 +1332,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/vendor/etc/display/DPU9__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU9__.xml \
     vendor/xiaomi/onyx/proprietary/vendor/etc/display/advanced_sf_offsets.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/advanced_sf_offsets.xml \
     vendor/xiaomi/onyx/proprietary/vendor/etc/display/pipe_config_DPU11__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/pipe_config_DPU11__.xml \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/display/sm8750_sr_1x_y1280x720.dlc:$(TARGET_COPY_OUT_VENDOR)/etc/display/sm8750_sr_1x_y1280x720.dlc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/display/sm8750_sr_1x_y544x960.dlc:$(TARGET_COPY_OUT_VENDOR)/etc/display/sm8750_sr_1x_y544x960.dlc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/display/sm8750_sr_1x_y720x1280.dlc:$(TARGET_COPY_OUT_VENDOR)/etc/display/sm8750_sr_1x_y720x1280.dlc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/display/sm8750_sr_1x_y960x544.dlc:$(TARGET_COPY_OUT_VENDOR)/etc/display/sm8750_sr_1x_y960x544.dlc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/display/sm8750_sr_2x_y1280x720.dlc:$(TARGET_COPY_OUT_VENDOR)/etc/display/sm8750_sr_2x_y1280x720.dlc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/display/sm8750_sr_2x_y544x960.dlc:$(TARGET_COPY_OUT_VENDOR)/etc/display/sm8750_sr_2x_y544x960.dlc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/display/sm8750_sr_2x_y720x1280.dlc:$(TARGET_COPY_OUT_VENDOR)/etc/display/sm8750_sr_2x_y720x1280.dlc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/display/sm8750_sr_2x_y960x544.dlc:$(TARGET_COPY_OUT_VENDOR)/etc/display/sm8750_sr_2x_y960x544.dlc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/display/sm8750_sr_3x_y384x640.dlc:$(TARGET_COPY_OUT_VENDOR)/etc/display/sm8750_sr_3x_y384x640.dlc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/display/sm8750_sr_3x_y640x384.dlc:$(TARGET_COPY_OUT_VENDOR)/etc/display/sm8750_sr_3x_y640x384.dlc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/display/thermallevel_to_fps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/thermallevel_to_fps.xml \
     vendor/xiaomi/onyx/proprietary/vendor/etc/dolby/dax-default-spatializer.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default-spatializer.xml \
     vendor/xiaomi/onyx/proprietary/vendor/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default.xml \
     vendor/xiaomi/onyx/proprietary/vendor/etc/dpm_vndr/vendor.dpm.conf:$(TARGET_COPY_OUT_VENDOR)/etc/dpm_vndr/vendor.dpm.conf \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/encoder.serialized.8750.O3.bin:$(TARGET_COPY_OUT_VENDOR)/etc/encoder.serialized.8750.O3.bin \
+    vendor/xiaomi/onyx/proprietary/vendor/etc/encoder16k_aihc.minn:$(TARGET_COPY_OUT_VENDOR)/etc/encoder16k_aihc.minn \
     vendor/xiaomi/onyx/proprietary/vendor/etc/eva/facedetection/bias.dat:$(TARGET_COPY_OUT_VENDOR)/etc/eva/facedetection/bias.dat \
     vendor/xiaomi/onyx/proprietary/vendor/etc/eva/facedetection/weight.dat:$(TARGET_COPY_OUT_VENDOR)/etc/eva/facedetection/weight.dat \
     vendor/xiaomi/onyx/proprietary/vendor/etc/eva/facelandmark/bias_1_1.dat:$(TARGET_COPY_OUT_VENDOR)/etc/eva/facelandmark/bias_1_1.dat \
@@ -1399,8 +1387,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/port-bridge.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/port-bridge.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/qcrilNrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qcrilNrd.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/qdcmss.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qdcmss.rc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/init/qesdk-manager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qesdk-manager.rc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/init/qesdk-secmanager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qesdk-secmanager.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/qmipriod.debug.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qmipriod.debug.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/qmipriod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qmipriod.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/qms.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qms.rc \
@@ -1497,8 +1483,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/vendor/etc/seccomp_policy/gnss@2.0-xtwifi-client.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/gnss@2.0-xtwifi-client.policy \
     vendor/xiaomi/onyx/proprietary/vendor/etc/seccomp_policy/imsrtp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/imsrtp.policy \
     vendor/xiaomi/onyx/proprietary/vendor/etc/seccomp_policy/qcrilnr@2.0.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qcrilnr@2.0.policy \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/seccomp_policy/qesdk.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qesdk.policy \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/seccomp_policy/qesdksec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qesdksec.policy \
     vendor/xiaomi/onyx/proprietary/vendor/etc/seccomp_policy/qms.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qms.policy \
     vendor/xiaomi/onyx/proprietary/vendor/etc/seccomp_policy/qsap_dcfd.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qsap_dcfd.policy \
     vendor/xiaomi/onyx/proprietary/vendor/etc/seccomp_policy/qsap_sensors.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qsap_sensors.policy \
@@ -2111,7 +2095,6 @@ PRODUCT_PACKAGES += \
     libQnnSystem \
     libQtiRilLoadable \
     libQtiSocket \
-    libSEGModel \
     libSNPE \
     libSNPESample \
     libSensorsInterface \
@@ -2126,10 +2109,10 @@ PRODUCT_PACKAGES += \
     libVoiceSdk \
     libWlanServiceJni \
     libXMFaceHeadBodyTrack \
-    lib_AIVC_decoder \
-    lib_AIVC_encoder \
     lib_bt_lhdc \
     lib_bt_mihc \
+    lib_decoder_aihc \
+    lib_encoder_aihc \
     libadm \
     libadreno_app_profiles \
     libadreno_compiler_cl \
@@ -2153,6 +2136,7 @@ PRODUCT_PACKAGES += \
     libaudiocloudctrl \
     libaudioplatformconverter.qti \
     libaudioserviceexampleimpl \
+    libauto_focus_stark \
     libav_miwnsencoder \
     libbacklight-calib \
     libbase64 \
@@ -2211,8 +2195,8 @@ PRODUCT_PACKAGES += \
     libcneoplookup \
     libcneqmiutils \
     libcodec2_soft_ac4dec \
-    libcodec2_soft_aivc_dec \
-    libcodec2_soft_aivc_enc \
+    libcodec2_soft_aihc_dec \
+    libcodec2_soft_aihc_enc \
     libcodec2_soft_ddpdec \
     libcodec2_soft_mihc_dec \
     libcodec2_soft_mihc_enc \
@@ -2224,6 +2208,7 @@ PRODUCT_PACKAGES += \
     libcom.xiaomi.ecoenginemonitor \
     libcom.xiaomi.eventcallback \
     libcom.xiaomi.grallocutils \
+    libcom.xiaomi.ionutils \
     libcom.xiaomi.mawutils \
     libcom.xiaomi.mawutilsold \
     libcom.xiaomi.metadatautils \
@@ -2338,7 +2323,6 @@ PRODUCT_PACKAGES += \
     libloc_eng_hub \
     libloc_mq_client \
     libloc_qwes_iface \
-    libloc_ril_client \
     libloc_socket \
     libloc_util \
     liblocation_api \
@@ -2363,6 +2347,7 @@ PRODUCT_PACKAGES += \
     libmemutils \
     libmfGhostDetection \
     libmfec \
+    libmi266 \
     libmialgo \
     libmialgo_ai_vision \
     libmialgo_aihighlight \
@@ -2389,6 +2374,8 @@ PRODUCT_PACKAGES += \
     libmisfpsop \
     libmisight \
     libmisops \
+    libmisops_3.0 \
+    libmisops_3.5 \
     libmisoundfx_aidl_ext \
     libmisoundsa \
     libmlremosaicengine \
@@ -2413,6 +2400,7 @@ PRODUCT_PACKAGES += \
     libnicm_recovery \
     libnicm_utils \
     libnicm_vh \
+    libnova \
     libnspdependencyservice \
     libnspdescriptorhandlerservice \
     libnspdiagservice \
@@ -2437,9 +2425,7 @@ PRODUCT_PACKAGES += \
     libopencv \
     libopencv3a \
     libopencv_core \
-    libopencv_core_se \
     libopencv_imgproc \
-    libopencv_imgproc_se \
     libopestriping \
     libops \
     libos \
@@ -2480,6 +2466,7 @@ PRODUCT_PACKAGES += \
     libqcodec2_imgtxrfilter \
     libqcodec2_mockfilter \
     libqcodec2_platform \
+    libqcodec2_roiencfilter \
     libqcodec2_streaminteg_filter \
     libqcodec2_utils \
     libqcodec2_v4l2codec \
@@ -2914,6 +2901,7 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libhalide_hexagon_remote_skel_so \
     vendor_lib_rfsa_adsp_libhme_dsp_skel_so \
     vendor_lib_rfsa_adsp_libmctfengine_skel_so \
+    vendor_lib_rfsa_adsp_libmi_vvc_lpf_skel_so \
     vendor_lib_rfsa_adsp_libmialgo_basic_cdsp_skel_so \
     vendor_lib_rfsa_adsp_libmialgo_rfs_cdsp_skel_so \
     vendor_lib_rfsa_adsp_libmlawbpostproc_dsp_skel_so \
@@ -2924,11 +2912,10 @@ PRODUCT_PACKAGES += \
     lib-imsvt \
     lib-imsvtextutils \
     lib-imsvtutils \
+    libSurfaceUtil_jni \
     libdiag_system \
-    libimscamera_jni \
     libimsmedia_jni \
     libmmosal \
-    libmmparser_lite \
     libmmrtpdecoder \
     libmmrtpencoder \
     libqcc \
@@ -2944,6 +2931,7 @@ PRODUCT_PACKAGES += \
     libwfdmmsink \
     libwfdmmsrc_system \
     libwfdnative \
+    libwfdparserlite \
     libwfdrtsp \
     libwfdservice \
     libwfdsinksm \
@@ -3093,9 +3081,11 @@ PRODUCT_PACKAGES += \
     libdisplaycount \
     libdisplaylog \
     libdither \
+    libdynamicelvss \
     libeyecare \
     libflatmode \
     libfpsmonitor \
+    libframemasterintf \
     libgf_hal \
     libhandgesture.arcsoft \
     libheichal \
@@ -3149,6 +3139,7 @@ PRODUCT_PACKAGES += \
     sensors.ultrasoundproximity \
     vendor.qti.gnss-V7-ndk \
     vendor.qti.gnss-service \
+    vendor.xiaomi.hardware.framemaster-V1-ndk \
     vendor.xiaomi.hardware.mediaeventgatherservice-V1-ndk \
     vendor.xiaomi.hardware.seccam-V1-ndk \
     odm_lib_rfsa_adsp_capi_elus_rx_so \
@@ -3165,10 +3156,8 @@ PRODUCT_PACKAGES += \
     TimeService \
     com.qualcomm.qti.gpudrivers.sun.api35 \
     uimgbaservice \
-    FrameworksUtilsSysService \
     PowerOffAlarm \
     QCC \
-    QtiTelephonyService \
     QtiTelephony \
     WfdService \
     ims \
@@ -3227,7 +3216,7 @@ PRODUCT_PACKAGES += \
     mwqem-saidl.xml \
     qasr_vintf.xml \
     qcrilhook-saidl.xml \
-    qesdk-manager.xml \
+    qms-dmapconsent-saidl.xml \
     qms-saidl.xml \
     qtiradio-saidl.xml \
     secure_element-service.xml \
@@ -3335,8 +3324,6 @@ PRODUCT_PACKAGES += \
     ppd \
     qcc-vendor \
     qdcmss \
-    qesdk-manager \
-    qesdk-secmanager \
     qmipriod \
     qms \
     qrtr-cfg \
@@ -3384,7 +3371,7 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     aon_front_i_1_aon_front_i_1_symlink64 \
-    libimscamera_jni_libimscamera_jni_symlink64 \
+    libSurfaceUtil_jni_libSurfaceUtil_jni_symlink64 \
     libimsmedia_jni_libimsmedia_jni_symlink64 \
     libwfdnative_libwfdnative_symlink64 \
     libEGL_adreno_libEGL_adreno_symlink64 \
