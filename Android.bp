@@ -21975,7 +21975,7 @@ cc_prebuilt_library_shared {
 	target: {
 		android_arm64: {
 			srcs: ["proprietary/odm/lib64/libdynamicelvss.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libhidltransport", "libhidlbase", "libmiSensorCtrl", "libmiXmlParser", "libbase", "libstagefright_foundation", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V2-ndk", "libc++", "libc", "libm", "libdl", ],
+			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libhidltransport", "libhidlbase", "libmiSensorCtrl", "libmiXmlParser", "libbase", "libstagefright_foundation", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
