@@ -3690,24 +3690,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "gralloc.default",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/hw/gralloc.default.so"],
-			shared_libs: ["liblog", "libcutils", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	relative_install_path: "hw",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libEseUtils",
 	owner: "xiaomi",
 	strip: {
@@ -3791,24 +3773,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/hw/libqtigatekeeper.so"],
 			shared_libs: ["android.hardware.gatekeeper-V1-ndk", "libhardware", "libbinder_ndk", "libbase", "libutils", "liblog", "libcutils", "libgatekeeper", "libkeymasterdeviceutils", "libqcbor", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	relative_install_path: "hw",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "mapper.qti",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/hw/mapper.qti.so"],
-			shared_libs: ["liblog", "libcutils", "libutils", "libhidlbase", "libgrallocutils", "libgralloccore", "libgralloctypes", "libsync", "libdmabufheap", "android.hardware.graphics.allocator-V2-ndk", "libvndksupport", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -4298,23 +4262,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/libApeSwDec.so"],
 			shared_libs: ["liblog", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libBlAlgointf",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libBlAlgointf.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libjsoncpp", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -7485,23 +7432,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libdfintf",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libdfintf.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libhidlbase", "libbinder", "libbinder_ndk", "vendor.xiaomi.hardware.displayfeature@1.0", "vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libdiag",
 	owner: "xiaomi",
 	strip: {
@@ -7579,57 +7509,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/libdisp-aba.so"],
 			shared_libs: ["libcutils", "liblog", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libdisplaydebug",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libdisplaydebug.so"],
-			shared_libs: ["liblog", "libcutils", "libutils", "libmisight", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libdisplayfeature",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libdisplayfeature.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libdisplayfeatureservice",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libdisplayfeatureservice.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk", "libdisplayfeature", "libhidltransport", "libhidlbase", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -7825,23 +7704,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libdpp_manager",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libdpp_manager.so"],
-			shared_libs: ["libcutils", "liblog", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libdpps",
 	owner: "xiaomi",
 	strip: {
@@ -7885,23 +7747,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/libdrmtime.so"],
 			shared_libs: ["libutils", "libcutils", "libdiag", "liblog", "libQSEEComAPI", "libtime_genoff", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libdrmutils",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libdrmutils.so"],
-			shared_libs: ["liblog", "libcutils", "libutils", "libdrm", "libdisplaydebug", "libsdmutils", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -8165,23 +8010,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libfilefinder",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libfilefinder.so"],
-			shared_libs: ["liblog", "libcutils", "libutils", "libdisplaydebug", "vendor.qti.hardware.display.demura-V1-ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libgame_enhance",
 	owner: "xiaomi",
 	strip: {
@@ -8395,23 +8223,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/libhdr_backlight_adapter.so"],
 			shared_libs: ["liblog", "libtinyxml2_1", "libcutils", "libutils", "libdisplaydebug", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libhdr_stub",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libhdr_stub.so"],
-			shared_libs: ["libcdsprpc", "libcutils", "liblog", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -12908,23 +12719,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libsdedrm",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libsdedrm.so"],
-			shared_libs: ["liblog", "libcutils", "libutils", "libdrm", "libdrmutils", "libdisplaydebug", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libsdm-brightnessaware-parser",
 	owner: "xiaomi",
 	strip: {
@@ -12993,57 +12787,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libsdmclient",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libsdmclient.so"],
-			shared_libs: ["libhidltransport", "libhidlbase", "libdfintf", "vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk", "vendor.xiaomi.hardware.displayfeature@1.0", "libBlAlgointf", "libjsoncpp", "vendor.xiaomi.hardware.framemaster-V1-ndk", "libframemasterintf", "libbinder_ndk", "liblog", "libcutils", "libutils", "libsdmcore", "libdisplaydebug", "libsdmutils", "libdrm", "libtinyxml2-v34", "libclient2slpi.notifier", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libsdmcore",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libsdmcore.so"],
-			shared_libs: ["libhidltransport", "libhidlbase", "libdfintf", "vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk", "vendor.xiaomi.hardware.displayfeature@1.0", "libBlAlgointf", "libjsoncpp", "vendor.xiaomi.hardware.framemaster-V1-ndk", "libframemasterintf", "libbinder_ndk", "libclient2slpi.notifier", "liblog", "libcutils", "libutils", "libdisplaydebug", "libsdmutils", "libdrm", "libdrmutils", "libsdedrm", "libsdmdal", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libsdmdal",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libsdmdal.so"],
-			shared_libs: ["libhidltransport", "libhidlbase", "libdfintf", "vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk", "vendor.xiaomi.hardware.displayfeature@1.0", "libBlAlgointf", "libjsoncpp", "vendor.xiaomi.hardware.framemaster-V1-ndk", "libframemasterintf", "libbinder_ndk", "libclient2slpi.notifier", "liblog", "libcutils", "libutils", "libdisplaydebug", "libsdmutils", "libdrm", "libdrmutils", "libsdedrm", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libsdmextension",
 	owner: "xiaomi",
 	strip: {
@@ -13053,23 +12796,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/libsdmextension.so"],
 			shared_libs: ["libdisplaydebug", "libsdmutils", "libdisplayqos", "libsdm-color", "libdisplayskuutils", "libtinyxml2_1", "libtestutils", "libcrypto", "libssl", "libsdmdal", "libsdedrm", "libutils", "libmemutils", "libvmfilexfer", "libintervmipc", "libdrm", "libbase", "libhidlbase", "libhidltransport", "libcutils", "libminksocket_vendor", "libqrtr", "android.hardware.thermal-V1-ndk", "libbinder", "libbinder_ndk", "libjsoncpp", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libsdmutils",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libsdmutils.so"],
-			shared_libs: ["liblog", "libcutils", "libutils", "libdisplaydebug", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -15865,108 +15591,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "vendor.display.color@1.0",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/vendor.display.color@1.0.so"],
-			shared_libs: ["libhidlbase", "liblog", "libutils", "libcutils", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "vendor.display.color@1.1",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/vendor.display.color@1.1.so"],
-			shared_libs: ["vendor.display.color@1.0", "libhidlbase", "liblog", "libutils", "libcutils", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "vendor.display.color@1.2",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/vendor.display.color@1.2.so"],
-			shared_libs: ["vendor.display.color@1.0", "vendor.display.color@1.1", "libhidlbase", "liblog", "libutils", "libcutils", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "vendor.display.color@1.3",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/vendor.display.color@1.3.so"],
-			shared_libs: ["vendor.display.color@1.0", "vendor.display.color@1.1", "vendor.display.color@1.2", "libhidlbase", "liblog", "libutils", "libcutils", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "vendor.display.color@1.4",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/vendor.display.color@1.4.so"],
-			shared_libs: ["vendor.display.color@1.0", "vendor.display.color@1.1", "vendor.display.color@1.2", "vendor.display.color@1.3", "libhidlbase", "liblog", "libutils", "libcutils", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "vendor.display.color@1.5",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/vendor.display.color@1.5.so"],
-			shared_libs: ["vendor.display.color@1.0", "vendor.display.color@1.1", "vendor.display.color@1.2", "vendor.display.color@1.3", "vendor.display.color@1.4", "libhidlbase", "liblog", "libutils", "libcutils", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "vendor.display.postproc@1.0",
 	owner: "xiaomi",
 	strip: {
@@ -16897,23 +16521,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.qconfig-V1-ndk.so"],
 			shared_libs: ["libbinder_ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "vendor.qti.hardware.qdutils_disp@1.0",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/vendor.qti.hardware.qdutils_disp@1.0.so"],
-			shared_libs: ["libhidlbase", "liblog", "libutils", "libcutils", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -18643,23 +18250,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "vendor.xiaomi.hardware.display.mihwcextension-V1-ndk",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/vendor.xiaomi.hardware.display.mihwcextension-V1-ndk.so"],
-			shared_libs: ["libbinder_ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "vendor.xiaomi.hardware.fx.tunnel-V1-ndk",
 	owner: "xiaomi",
 	strip: {
@@ -18702,23 +18292,6 @@ cc_prebuilt_library_shared {
 	target: {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/vendor.xiaomi.sensor.camera-V1-ndk.so"],
-			shared_libs: ["libbinder_ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "vendor.xiaomi.sensor.citsensorservice-V1-ndk",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/vendor.xiaomi.sensor.citsensorservice-V1-ndk.so"],
 			shared_libs: ["libbinder_ndk", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
@@ -21335,24 +20908,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "displayfeature.default",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/hw/displayfeature.default.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbase", "libbinder_ndk", "libxml2", "libdrm", "libstagefright_foundation", "libhidltransport", "libhidlbase", "libtinyxml2-v34", "libhardware", "android.hardware.graphics.allocator@2.0", "android.hardware.graphics.allocator@3.0", "android.hardware.graphics.mapper@3.0", "android.hardware.graphics.common@1.2", "libmiSensorCtrl", "libtruetone", "libvideomode", "libpaperMode", "libmiBrightness", "libcolortempmode", "libflatmode", "libmi_dspp", "libMiDispDevManager", "libsdr2hdr", "libsre", "libdither", "librhytheyecare", "libhistprocess", "libdisplaylog", "libadaptivehdr", "libdynamicelvss", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libqservice", "libsdm-disp-vndapis", "libgrallocutils", "libqdMetaData", "vendor.qti.hardware.display.mapper@3.0", "vendor.qti.hardware.display.allocator@3.0", "vendor.qti.hardware.display.mapperextensions@1.0", "libmi-stc-HW-modulate", "libmiClstc", "libdisplayconfig.qti", "libfpsmonitor", "libdisplaycount", "libmiXmlParser", "libmieventnodewatch", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	relative_install_path: "hw",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "fingerprint.goodix_fod.default",
 	owner: "xiaomi",
 	strip: {
@@ -21423,23 +20978,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libMiDispDevManager",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libMiDispDevManager.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libdrm", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libMiEmojiEffect",
 	owner: "xiaomi",
 	strip: {
@@ -21500,23 +21038,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/odm/lib64/libTrueSight.so"],
 			shared_libs: ["liblog", "libz", "libEGL", "libGLESv3", "libOpenCL", "libnativewindow", "libGLESv2", "libm", "libdl", "libc", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libadaptivehdr",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libadaptivehdr.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libhidltransport", "libhidlbase", "libmiSensorCtrl", "libmiXmlParser", "libbinder_ndk", "libbase", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libmiClstc", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -21865,40 +21386,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libclient2slpi.notifier",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libclient2slpi.notifier.so"],
-			shared_libs: ["libutils", "libcutils", "liblog", "libhardware", "libbinder_ndk", "vendor.xiaomi.sensor.citsensorservice-V1-ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libcolortempmode",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libcolortempmode.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libhidltransport", "libhidlbase", "libmiXmlParser", "libbase", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libcrussp",
 	owner: "xiaomi",
 	strip: {
@@ -21908,125 +21395,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/odm/lib64/libcrussp.so"],
 			shared_libs: ["liblog", "libtinyalsa", "libagmmixer", "libaudiocorehal.qti", "libagm", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libdisplaycount",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libdisplaycount.so"],
-			shared_libs: ["libutils", "liblog", "libcutils", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libdisplaylog",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libdisplaylog.so"],
-			shared_libs: ["libutils", "liblog", "libcutils", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libdither",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libdither.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libhidltransport", "libhidlbase", "libmiSensorCtrl", "libmiXmlParser", "libbase", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libmi-stc-HW-modulate", "libstagefright_foundation", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libdynamicelvss",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libdynamicelvss.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libhidltransport", "libhidlbase", "libmiSensorCtrl", "libmiXmlParser", "libbase", "libstagefright_foundation", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libeyecare",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libeyecare.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libhidltransport", "libhidlbase", "libmiXmlParser", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libflatmode",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libflatmode.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libhidltransport", "libhidlbase", "libmiXmlParser", "libbase", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libfpsmonitor",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libfpsmonitor.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libhidltransport", "libhidlbase", "libmiXmlParser", "libdisplayconfig.qti", "libmi-stc-HW-modulate", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -22103,74 +21471,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libhistprocess",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libhistprocess.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libhidltransport", "libhidlbase", "libmiSensorCtrl", "libmiXmlParser", "libbase", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libmi-stc-HW-modulate",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libmi-stc-HW-modulate.so"],
-			shared_libs: ["liblog", "libcutils", "libutils", "libdisplaydebug", "libsdm-color", "libbinder", "libtinyxml2_1", "libsdmutils", "libqservice", "libstagefright_foundation", "libxml2", "libmiXmlParser", "libqdcm-algo", "libeyecare", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libmiBrightness",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libmiBrightness.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libhidltransport", "libhidlbase", "libmiXmlParser", "libstagefright_foundation", "libMiDispDevManager", "libbase", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libfpsmonitor", "libqservice", "libdisplayconfig.qti", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libmiClstc",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libmiClstc.so"],
-			shared_libs: ["liblog", "libcutils", "libutils", "libdisplaydebug", "libsdm-color", "libbinder", "libtinyxml2_1", "libhdr_backlight_adapter", "libsdmutils", "libqservice", "libstagefright_foundation", "libxml2", "libmiXmlParser", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libmiSAT",
 	owner: "xiaomi",
 	strip: {
@@ -22205,23 +21505,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libmiSensorCtrl",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libmiSensorCtrl.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libbase", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libmiStereoCalibLib_qual",
 	owner: "xiaomi",
 	strip: {
@@ -22239,23 +21522,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libmiXmlParser",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libmiXmlParser.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libhidltransport", "libhidlbase", "libxml2", "libtinyxml2-v34", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libmiZA",
 	owner: "xiaomi",
 	strip: {
@@ -22265,23 +21531,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/odm/lib64/libmiZA.so"],
 			shared_libs: ["libmialgo_utils", "libion", "libOpenCL", "libcdsprpc", "liblog", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libmi_dspp",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libmi_dspp.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libmiXmlParser", "libmi-stc-HW-modulate", "libqservice", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -22443,23 +21692,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libmieventnodewatch",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libmieventnodewatch.so"],
-			shared_libs: ["libutils", "liblog", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libmiocr",
 	owner: "xiaomi",
 	strip: {
@@ -22562,23 +21794,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libpaperMode",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libpaperMode.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libhidltransport", "libhidlbase", "libmiXmlParser", "libbase", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libmi-stc-HW-modulate", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libportrait_repair_qnn",
 	owner: "xiaomi",
 	strip: {
@@ -22613,40 +21828,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "librhytheyecare",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/librhytheyecare.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libhidltransport", "libhidlbase", "libmiSensorCtrl", "libmiXmlParser", "libbase", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libsdr2hdr",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libsdr2hdr.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libhidltransport", "libhidlbase", "libmiSensorCtrl", "libmiXmlParser", "libbase", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libmi-stc-HW-modulate", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libsiaalgocal",
 	owner: "xiaomi",
 	strip: {
@@ -22656,23 +21837,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/odm/lib64/libsiaalgocal.so"],
 			shared_libs: ["liblog", "libtinyalsa", "libagmmixer", "libar-pal", "libaudiocorehal.qti", "libagm", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libsre",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libsre.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libbase", "libhidltransport", "libhidlbase", "libmiSensorCtrl", "libmiXmlParser", "libstagefright_foundation", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libmi-stc-HW-modulate", "libfpsmonitor", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -22775,40 +21939,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/odm/lib64/libtouchreport_sensor.so"],
 			shared_libs: ["libtensorflowlite_touch_c", "libdl", "liblog", "libc", "libm", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libtruetone",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libtruetone.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libhidltransport", "libhidlbase", "libmiSensorCtrl", "libmiXmlParser", "libbase", "libMiDispDevManager", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libfpsmonitor", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	device_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libvideomode",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/lib64/libvideomode.so"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libbinder_ndk", "libbase", "libhidltransport", "libhidlbase", "libmiXmlParser", "libmi_dspp", "libsdr2hdr", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -23615,15 +22745,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-	name: "mapper.qti.xml",
-	owner: "xiaomi",
-	src: "proprietary/vendor/etc/vintf/manifest/mapper.qti.xml",
-	filename_from_src: true,
-	sub_dir: "vintf/manifest",
-	soc_specific: true,
-}
-
-prebuilt_etc_xml {
 	name: "media_c2_mi.xml",
 	owner: "xiaomi",
 	src: "proprietary/vendor/etc/vintf/manifest/media_c2_mi.xml",
@@ -23771,15 +22892,6 @@ prebuilt_etc_xml {
 	name: "vendor.qti.hardware.data.iwlandata.xml",
 	owner: "xiaomi",
 	src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.data.iwlandata.xml",
-	filename_from_src: true,
-	sub_dir: "vintf/manifest",
-	soc_specific: true,
-}
-
-prebuilt_etc_xml {
-	name: "vendor.qti.hardware.display.composer-service3_v3_xiaomi.xml",
-	owner: "xiaomi",
-	src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.display.composer-service3_v3_xiaomi.xml",
 	filename_from_src: true,
 	sub_dir: "vintf/manifest",
 	soc_specific: true,
@@ -24002,15 +23114,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-	name: "vendor.xiaomi.hardware.displayfeature_aidl-service.xml",
-	owner: "xiaomi",
-	src: "proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.hardware.displayfeature_aidl-service.xml",
-	filename_from_src: true,
-	sub_dir: "vintf/manifest",
-	soc_specific: true,
-}
-
-prebuilt_etc_xml {
 	name: "vendor.xiaomi.hardware.quickcamera.xml",
 	owner: "xiaomi",
 	src: "proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.hardware.quickcamera.xml",
@@ -24086,15 +23189,6 @@ prebuilt_etc_xml {
 	name: "vendor.xiaomi.hw.touchfeature-service.xml",
 	owner: "xiaomi",
 	src: "proprietary/odm/etc/vintf/manifest/vendor.xiaomi.hw.touchfeature-service.xml",
-	filename_from_src: true,
-	sub_dir: "vintf/manifest",
-	device_specific: true,
-}
-
-prebuilt_etc_xml {
-	name: "vendor.xiaomi.sensor.citsensorservice.aidl.xml",
-	owner: "xiaomi",
-	src: "proprietary/odm/etc/vintf/manifest/vendor.xiaomi.sensor.citsensorservice.aidl.xml",
 	filename_from_src: true,
 	sub_dir: "vintf/manifest",
 	device_specific: true,
@@ -24209,23 +23303,6 @@ cc_prebuilt_binary {
 		android_arm64: {
 			srcs: ["proprietary/vendor/bin/diag-router"],
 			shared_libs: ["libutils", "libqrtr", "liblog", "libcutils", "libavservices_minijail", "libbinder_ndk", "vendor.qti.diaghal-V1-ndk_vendor", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	strip: {
-		none: true,
-	},
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_binary {
-	name: "displayfeature",
-	owner: "xiaomi",
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/bin/displayfeature"],
-			shared_libs: ["libcutils", "liblog", "libutils", "libbinder", "libdisplayfeatureservice", "libtflite", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -24589,24 +23666,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-	name: "vendor.qti.hardware.display.composer-service",
-	owner: "xiaomi",
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/bin/hw/vendor.qti.hardware.display.composer-service"],
-		},
-	},
-	compile_multilib: "64",
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-	prefer: true,
-	relative_install_path: "hw",
-	soc_specific: true,
-}
-
-cc_prebuilt_binary {
 	name: "vendor.qti.hardware.minkipcbinder@1.0-service",
 	owner: "xiaomi",
 	target: {
@@ -24721,24 +23780,6 @@ cc_prebuilt_binary {
 		android_arm64: {
 			srcs: ["proprietary/vendor/bin/hw/vendor.qti.media.c2audio@1.0-service"],
 			shared_libs: ["server_configurable_flags", "libaconfig_storage_read_api_cc", "libbase", "libcodec2", "libcodec2_hal_common", "libcodec2_vndk", "android.hardware.media.c2-V1-ndk", "libbinder_ndk", "libcodec2_aidl", "libutils", "libcutils", "liblog", "libavservices_minijail", "libbinder", "libvndksupport", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	strip: {
-		none: true,
-	},
-	prefer: true,
-	relative_install_path: "hw",
-	soc_specific: true,
-}
-
-cc_prebuilt_binary {
-	name: "vendor.xiaomi.hardware.displayfeature_aidl-service",
-	owner: "xiaomi",
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/bin/hw/vendor.xiaomi.hardware.displayfeature_aidl-service"],
-			shared_libs: ["liblog", "libcutils", "libbase", "libutils", "libbinder", "libhardware", "libbinder_ndk", "vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -25742,24 +24783,6 @@ cc_prebuilt_binary {
 		android_arm64: {
 			srcs: ["proprietary/odm/bin/hw/vendor.xiaomi.hw.touchfeature-service"],
 			shared_libs: ["libmisight", "libcutils", "libutils", "libbase", "liblog", "libxml2", "libbinder_ndk", "vendor.xiaomi.hw.touchfeature-V1-ndk", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "libhidlbase", "libstagefright_foundation", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	strip: {
-		none: true,
-	},
-	prefer: true,
-	relative_install_path: "hw",
-	device_specific: true,
-}
-
-cc_prebuilt_binary {
-	name: "vendor.xiaomi.sensor.citsensorservice.aidl",
-	owner: "xiaomi",
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl"],
-			shared_libs: ["libprotobuf-cpp-lite-21.12-vendorcompat", "android.hardware.graphics.common-V7-ndk", "android.hardware.graphics.allocator-V2-ndk", "libutils", "liblog", "libcutils", "libhardware", "libbase", "libsnsapi", "libtinyxml2-v34", "libjsoncpp", "libsensorslog", "libbinder_ndk", "libqsh", "libui", "vendor.xiaomi.sensor.citsensorservice-V1-ndk", "android.frameworks.sensorservice-V1-ndk", "android.hardware.sensors-V3-ndk", "android.hardware.common-V2-ndk", "vendor.qti.hardware.display.config-V12-ndk", "libmisight", "xiaomi.system.hypsys.common-V1-ndk", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",

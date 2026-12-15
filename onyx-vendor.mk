@@ -947,105 +947,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/xiaomismartaeconfig.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomismartaeconfig.json \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/xmi_slmt_4x_1080p.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/xmi_slmt_4x_1080p.dlc \
     vendor/xiaomi/onyx/proprietary/odm/etc/camera/xmi_slmt_4x_720p.dlc:$(TARGET_COPY_OUT_ODM)/etc/camera/xmi_slmt_4x_720p.dlc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/df_default.xml:$(TARGET_COPY_OUT_ODM)/etc/df_default.xml \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/cct_pcc.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/cct_pcc.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut0.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut1.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut1.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut10.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut10.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut11.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut11.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut12.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut12.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut2.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut2.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut3.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut3.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut4.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut4.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut5.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut5.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut6.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut6.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut7.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut7.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut8.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut8.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut9.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLut9.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLutInfo.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/ClstcLutInfo.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/PicHDRLchIn.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/PicHDRLchIn.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/clstc_gc_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/clstc_gc_0.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/clstc_igc_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/clstc/clstc_igc_0.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLutInfo.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLutInfo.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_0.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_1.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_1.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_10.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_10.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_11.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_11.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_12.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_12.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_13.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_13.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_14.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_14.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_15.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_15.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_16.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_16.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_17.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_17.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_18.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_18.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_19.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_19.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_2.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_2.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_20.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_20.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_21.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_21.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_22.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_22.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_23.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_23.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_24.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_24.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_25.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_25.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_3.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_3.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_4.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_4.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_5.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_5.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_6.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_6.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_7.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_7.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_8.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_8.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_9.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/miLut_9.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/mi_gc_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/mi_gc_0.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/mi_gc_1.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/mi_gc_1.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/mi_gc_2.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/mi_gc_2.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/mi_gc_3.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_36_02_0b_dsc_vid/mi_gc_3.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/cct_pcc.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/cct_pcc.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut0.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut1.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut1.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut10.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut10.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut11.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut11.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut12.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut12.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut2.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut2.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut3.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut3.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut4.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut4.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut5.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut5.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut6.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut6.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut7.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut7.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut8.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut8.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut9.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLut9.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLutInfo.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/ClstcLutInfo.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/PicHDRLchIn.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/PicHDRLchIn.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/clstc_gc_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/clstc_gc_0.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/clstc_igc_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/clstc/clstc_igc_0.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLutInfo.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLutInfo.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_0.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_1.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_1.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_10.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_10.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_11.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_11.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_12.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_12.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_13.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_13.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_14.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_14.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_15.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_15.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_16.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_16.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_17.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_17.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_18.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_18.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_19.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_19.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_2.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_2.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_20.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_20.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_21.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_21.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_22.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_22.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_23.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_23.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_24.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_24.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_25.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_25.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_3.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_3.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_4.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_4.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_5.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_5.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_6.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_6.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_7.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_7.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_8.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_8.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_9.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/miLut_9.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/mi_gc_0.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/mi_gc_0.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/mi_gc_1.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/mi_gc_1.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/mi_gc_2.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/mi_gc_2.txt \
-    vendor/xiaomi/onyx/proprietary/odm/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/mi_gc_3.txt:$(TARGET_COPY_OUT_ODM)/etc/disp0/mdss_dsi_o10u_42_02_0a_dsc_vid/mi_gc_3.txt \
     vendor/xiaomi/onyx/proprietary/odm/etc/display/qdcm_calib_data_xiaomi_o10u_36_02_0b_video_mode_dsc_dsi_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_xiaomi_o10u_36_02_0b_video_mode_dsc_dsi_panel.json \
     vendor/xiaomi/onyx/proprietary/odm/etc/display/qdcm_calib_data_xiaomi_o10u_42_02_0a_video_mode_dsc_dsi_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_xiaomi_o10u_42_02_0a_video_mode_dsc_dsi_panel.json \
     vendor/xiaomi/onyx/proprietary/odm/etc/dolby/dax-default-spatializer.xml:$(TARGET_COPY_OUT_ODM)/etc/dolby/dax-default-spatializer.xml \
@@ -1059,7 +960,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/odm/etc/init/misensor_camera.rc:$(TARGET_COPY_OUT_ODM)/etc/init/misensor_camera.rc \
     vendor/xiaomi/onyx/proprietary/odm/etc/init/vendor.xiaomi.hardware.mlipay-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hardware.mlipay-service.rc \
     vendor/xiaomi/onyx/proprietary/odm/etc/init/vendor.xiaomi.hw.touchfeature-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.hw.touchfeature-service.rc \
-    vendor/xiaomi/onyx/proprietary/odm/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.xiaomi.sensor.citsensorservice.aidl.rc \
     vendor/xiaomi/onyx/proprietary/odm/etc/izat_device.conf:$(TARGET_COPY_OUT_ODM)/etc/izat_device.conf \
     vendor/xiaomi/onyx/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     vendor/xiaomi/onyx/proprietary/vendor/etc/libnfc-nxp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nxp.conf \
@@ -1287,7 +1187,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/vendor/etc/camera/cameraopt_perf.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/cameraopt_perf.json \
     vendor/xiaomi/onyx/proprietary/vendor/etc/camera/cameraopt_vendor.json:$(TARGET_COPY_OUT_VENDOR)/etc/camera/cameraopt_vendor.json \
     vendor/xiaomi/onyx/proprietary/vendor/etc/card-defs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/card-defs.xml \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/clstc_config_library.xml:$(TARGET_COPY_OUT_VENDOR)/etc/clstc_config_library.xml \
     vendor/xiaomi/onyx/proprietary/vendor/etc/cne/mwqem.conf:$(TARGET_COPY_OUT_VENDOR)/etc/cne/mwqem.conf \
     vendor/xiaomi/onyx/proprietary/vendor/etc/cne/profileMwqem.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cne/profileMwqem.xml \
     vendor/xiaomi/onyx/proprietary/vendor/etc/cne/wqeclient/ATT/ATT_profile1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cne/wqeclient/ATT/ATT_profile1.xml \
@@ -1407,7 +1306,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.qti.hardware.alarm-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.alarm-service.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.qti.hardware.capabilityconfigstore-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.capabilityconfigstore-service.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.qti.hardware.display.color-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.color-service.rc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.qti.hardware.display.composer-service_xiaomi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.composer-service_xiaomi.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.qti.hardware.dsp-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.dsp-service.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.qti.hardware.minkipcbinder@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.minkipcbinder@1.0-service.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.qti.hardware.perf2-hal-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.perf2-hal-service.rc \
@@ -1422,7 +1320,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.qti.tftp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.tftp.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.sensors.qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.qti.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.sensors.sscrpcd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sensors.sscrpcd.rc \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/vppservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vppservice.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/init/wfdvndservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wfdvndservice.rc \
     vendor/xiaomi/onyx/proprietary/vendor/etc/kvh2xml.xml:$(TARGET_COPY_OUT_VENDOR)/etc/kvh2xml.xml \
@@ -1501,7 +1398,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/vendor/etc/sensors/javalibs/odpmanagerlib-aar:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/javalibs/odpmanagerlib-aar \
     vendor/xiaomi/onyx/proprietary/vendor/etc/sensors/sns_odp_config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sns_odp_config \
     vendor/xiaomi/onyx/proprietary/vendor/etc/sensors/sns_reg_config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sns_reg_config \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/snapdragon_color_libs_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/snapdragon_color_libs_config.xml \
     vendor/xiaomi/onyx/proprietary/vendor/etc/ssg/ta_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/ta_config.json \
     vendor/xiaomi/onyx/proprietary/vendor/etc/ssg/tz_whitelist.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/tz_whitelist.json \
     vendor/xiaomi/onyx/proprietary/vendor/etc/sysconfig/cacert-oem-defined-uids.xml:$(TARGET_COPY_OUT_VENDOR)/etc/sysconfig/cacert-oem-defined-uids.xml \
@@ -2004,13 +1900,11 @@ PRODUCT_PACKAGES += \
     camera.qcom \
     com.qti.chi.offline \
     com.qti.chi.override \
-    gralloc.default \
     libEseUtils \
     libaudiocorehal.default \
     libaudiocorehal.qti \
     libaudioeffecthal.qti \
     libqtigatekeeper \
-    mapper.qti \
     mbedtls_qti \
     vendor.qti.hardware.alarm-impl \
     vendor.qti.hardware.bluetooth.finder-impl-qti \
@@ -2039,7 +1933,6 @@ PRODUCT_PACKAGES += \
     libATFWD \
     libAlacSwDec \
     libApeSwDec \
-    libBlAlgointf \
     libCB \
     libCneAppJni \
     libDISAlgos \
@@ -2226,15 +2119,11 @@ PRODUCT_PACKAGES += \
     libdeccfg \
     libdeflicker \
     libdemura_oem_plugin \
-    libdfintf \
     libdiag \
     libdiagatbparser \
     libdiagjni \
     libdigital-dimming \
     libdisp-aba \
-    libdisplaydebug \
-    libdisplayfeature \
-    libdisplayfeatureservice \
     libdisplayqos \
     libdisplayskuutils \
     libdlbdsservice \
@@ -2246,11 +2135,9 @@ PRODUCT_PACKAGES += \
     libdolbyencoderprocessor \
     libdolbyottcameracontrol \
     libdolbyproxyandroid \
-    libdpp_manager \
     libdpps \
     libdrmfs \
     libdrmtime \
-    libdrmutils \
     libdsd2pcm \
     libdsi_netctrl \
     libdsutils \
@@ -2266,7 +2153,6 @@ PRODUCT_PACKAGES += \
     libfastcvopt \
     libfastmessage \
     libfeutils \
-    libfilefinder \
     libgame_enhance \
     libgdtap \
     libgeofencing \
@@ -2280,7 +2166,6 @@ PRODUCT_PACKAGES += \
     libhdcpsrm \
     libhdr10plus \
     libhdr_backlight_adapter \
-    libhdr_stub \
     libhdr_tm \
     libhdrdynamic \
     libhdrdynamicootf \
@@ -2545,16 +2430,11 @@ PRODUCT_PACKAGES += \
     libscveObjectSegmentation \
     libscveObjectTracker \
     libscveObjectTracker_stub \
-    libsdedrm \
     libsdm-brightnessaware-parser \
     libsdm-color \
     libsdm-colormgr-algo \
     libsdm-disp-vndapis \
-    libsdmclient \
-    libsdmcore \
-    libsdmdal \
     libsdmextension \
-    libsdmutils \
     libsdsprpc \
     libseclog \
     libsensor_calibration \
@@ -2717,12 +2597,6 @@ PRODUCT_PACKAGES += \
     libspatializeraidl \
     libswgamedapaidl \
     libswspatializeraidl \
-    vendor.display.color@1.0 \
-    vendor.display.color@1.1 \
-    vendor.display.color@1.2 \
-    vendor.display.color@1.3 \
-    vendor.display.color@1.4 \
-    vendor.display.color@1.5 \
     vendor.display.postproc@1.0 \
     vendor.dolby.dms-V1-ndk \
     vendor.dolby.hardware.dms@2.0 \
@@ -2778,7 +2652,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.perf2-V1-ndk \
     vendor.qti.hardware.qasr-V2-ndk \
     vendor.qti.hardware.qconfig-V1-ndk \
-    vendor.qti.hardware.qdutils_disp@1.0 \
     vendor.qti.hardware.qseecom-V1-ndk \
     vendor.qti.hardware.qseecom@1.0 \
     vendor.qti.hardware.qteeconnector@1.0 \
@@ -2880,11 +2753,9 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.camera.injection-service \
     vendor.xiaomi.hardware.camera.synthetic-V1-ndk \
     vendor.xiaomi.hardware.camera.synthetic-impl \
-    vendor.xiaomi.hardware.display.mihwcextension-V1-ndk \
     vendor.xiaomi.hardware.fx.tunnel-V1-ndk \
     vendor.xiaomi.hardware.mlipay-V1-ndk \
     vendor.xiaomi.sensor.camera-V1-ndk \
-    vendor.xiaomi.sensor.citsensorservice-V1-ndk \
     vendor_lib_rfsa_adsp_activity_napp_header \
     vendor_lib_rfsa_adsp_activity_so \
     vendor_lib_rfsa_adsp_chre_qsh_shim_so \
@@ -3044,17 +2915,14 @@ PRODUCT_PACKAGES += \
     com.xiaomi.zsl.nightmotionzslbanding \
     com.xiaomi.zsl.single \
     com.xiaomi.zsl.sr \
-    displayfeature.default \
     fingerprint.goodix_fod.default \
     fingerprint.jiiov.default \
     libAncHumanPreviewBokeh \
     libIntelligentFocus \
-    libMiDispDevManager \
     libMiEmojiEffect \
     libMiStereoFactoryCalibAnalyzeBin_qual \
     libMiVideoFilter \
     libTrueSight \
-    libadaptivehdr \
     libanc_edof_checker \
     libanc_single_bokeh \
     libanc_supervq \
@@ -3075,31 +2943,15 @@ PRODUCT_PACKAGES += \
     libawcal \
     libcamera_scene \
     libcameraheif \
-    libclient2slpi.notifier \
-    libcolortempmode \
     libcrussp \
-    libdisplaycount \
-    libdisplaylog \
-    libdither \
-    libdynamicelvss \
-    libeyecare \
-    libflatmode \
-    libfpsmonitor \
     libframemasterintf \
     libgf_hal \
     libhandgesture.arcsoft \
     libheichal \
-    libhistprocess \
-    libmi-stc-HW-modulate \
-    libmiBrightness \
-    libmiClstc \
     libmiSAT \
     libmiSATTranslate \
-    libmiSensorCtrl \
     libmiStereoCalibLib_qual \
-    libmiXmlParser \
     libmiZA \
-    libmi_dspp \
     libmiaio_aio_seg \
     libmialgo_aio_seg \
     libmialgo_aisp \
@@ -3109,28 +2961,21 @@ PRODUCT_PACKAGES += \
     libmialgo_ds_nn \
     libmialgo_sd \
     libmialgo_utils \
-    libmieventnodewatch \
     libmiocr \
     libmiphone_capture_bokeh \
     libmiphone_dualcam_depth_aideploy \
     libmismartae \
     libmlipay \
     libmorpho_Depurple \
-    libpaperMode \
     libportrait_repair_qnn \
     librfs_warp \
-    librhytheyecare \
-    libsdr2hdr \
     libsiaalgocal \
-    libsre \
     libtensorflowlite_touch_c \
     libtfacal \
     libtouchreport \
     libtouchreport_alg \
     libtouchreport_hal \
     libtouchreport_sensor \
-    libtruetone \
-    libvideomode \
     libwa_widelens_undistort \
     libwindns \
     libwvkeybox \
@@ -3211,7 +3056,6 @@ PRODUCT_PACKAGES += \
     dpm-saidl.xml \
     imsdcservice-saidl.xml \
     manifest_btaudiocoreservices_qti.xml \
-    mapper.qti.xml \
     media_c2_mi.xml \
     mwqem-saidl.xml \
     qasr_vintf.xml \
@@ -3229,7 +3073,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.capabilityconfigstore-service.xml \
     vendor.qti.hardware.data.connectionaidl.xml \
     vendor.qti.hardware.data.iwlandata.xml \
-    vendor.qti.hardware.display.composer-service3_v3_xiaomi.xml \
     vendor.qti.hardware.dsp-service.xml \
     vendor.qti.hardware.hexlp-service.xml \
     vendor.qti.hardware.minkipcbinder-service.xml \
@@ -3254,7 +3097,6 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.camera.aon-impl.xml \
     vendor.xiaomi.hardware.aidl.intentaware-service.xml \
     vendor.xiaomi.hardware.aidlbgservice-service.xml \
-    vendor.xiaomi.hardware.displayfeature_aidl-service.xml \
     vendor.xiaomi.hardware.quickcamera.xml \
     vendor.qti.qccsyshal_aidl-service.xml \
     vendor.qti.qesdsys.service.xml \
@@ -3264,7 +3106,6 @@ PRODUCT_PACKAGES += \
     misensor_camera.xml \
     vendor.qti.gnss-service.xml \
     vendor.xiaomi.hw.touchfeature-service.xml \
-    vendor.xiaomi.sensor.citsensorservice.aidl.xml \
     adpl \
     adsprpcd \
     batterysecret \
@@ -3272,7 +3113,6 @@ PRODUCT_PACKAGES += \
     cnd \
     cnss-daemon \
     diag-router \
-    displayfeature \
     dspservice \
     edgnss-daemon \
     engine-service \
@@ -3293,7 +3133,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.alarm-service \
     vendor.qti.hardware.capabilityconfigstore-service \
     vendor.qti.hardware.display.color-service \
-    vendor.qti.hardware.display.composer-service \
     vendor.qti.hardware.minkipcbinder@1.0-service \
     vendor.qti.hardware.perf2-hal-service \
     vendor.qti.hardware.qseecom@1.0-service \
@@ -3301,7 +3140,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.trustedui-aidl-service-qti \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2audio@1.0-service \
-    vendor.xiaomi.hardware.displayfeature_aidl-service \
     ims-dataservice-daemon \
     ims_rtp_daemon \
     imsdaemon \
@@ -3365,7 +3203,6 @@ PRODUCT_PACKAGES += \
     dvs-aidl-service \
     misensor_camera \
     vendor.xiaomi.hw.touchfeature-service \
-    vendor.xiaomi.sensor.citsensorservice.aidl \
     mlipayd \
     toucheventcheck
 
