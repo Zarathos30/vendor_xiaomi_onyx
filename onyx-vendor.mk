@@ -1553,6 +1553,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     libcamera_algoup_jni.xiaomi \
     libcamera_mianode_jni.xiaomi \
+    libmedia_jni_utils-v36 \
     libmicampostproc_client \
     vendor.qti.diaghal-V1-ndk \
     vendor.xiaomi.hardware.campostproc@1.0 \
@@ -2872,6 +2873,7 @@ PRODUCT_PACKAGES += \
     uimgbalibrary \
     uimgbamanagerlibrary \
     uimservicelibrary \
+    camerax-vendor-extensions \
     qcrilhook \
     vendor.qti.hardware.alarm-V1.0-java \
     vendor.qti.ims.connection-V1.0-java \

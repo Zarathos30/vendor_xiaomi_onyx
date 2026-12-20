@@ -2,7 +2,7 @@
 <!-- MIUI ADD: Adapt_MIUIAdaptFrame-->
 <displayConfiguration>
     <!-- Global Brightness-Nit mapping -->
-    <screenBrightnessMap>
+    <screenBrightnessMap interpolation="linear">
         <point>
             <value>0.000854597</value>
             <nits>2.0</nits>
@@ -16,6 +16,10 @@
             <nits>3200.0</nits>
         </point>
     </screenBrightnessMap>
+    <screenBrightnessRampFastIncrease>0.3010010988</screenBrightnessRampFastIncrease>
+    <screenBrightnessRampFastDecrease>0.3010010988</screenBrightnessRampFastDecrease>
+    <screenBrightnessRampSlowIncrease>0.2408130875</screenBrightnessRampSlowIncrease>
+    <screenBrightnessRampSlowDecrease>0.2408130875</screenBrightnessRampSlowDecrease>
     <!-- root node for HBM-->
     <highBrightnessMode enabled="true">
         <!-- Transition point brightness from normal to HBM mode -->
