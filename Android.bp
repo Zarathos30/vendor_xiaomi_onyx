@@ -6904,6 +6904,23 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+	name: "libcodec2_aidl_prebuilt",
+	owner: "xiaomi",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/vendor/lib64/libcodec2_aidl_prebuilt.so"],
+			shared_libs: ["server_configurable_flags", "libaconfig_storage_read_api_cc", "android.hardware.common-V2-ndk", "android.hardware.media.bufferpool2-V2-ndk", "android.hardware.media.c2-V1-ndk", "libbase", "libbinder_ndk", "libcodec2", "libcodec2_hal_common", "libcodec2_vndk", "libcutils", "libhidlbase", "liblog", "libnativewindow", "libstagefright_aidl_bufferpool2", "libstagefright_bufferpool@2.0.1", "libui", "libutils", "libcodec2_hidl_plugin", "libc++", "libc", "libm", "libdl", ],
+		},
+	},
+	compile_multilib: "64",
+	prefer: true,
+	soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
 	name: "libcodec2_soft_ac4dec",
 	owner: "xiaomi",
 	strip: {
@@ -19102,6 +19119,23 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+	name: "vendor.qti.ImsVtService-ndk",
+	owner: "xiaomi",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/lib64/vendor.qti.ImsVtService-ndk.so"],
+			shared_libs: ["libbinder_ndk", "libnativewindow", "libc++", "libc", "libm", "libdl", ],
+		},
+	},
+	compile_multilib: "64",
+	prefer: true,
+	system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
 	name: "vendor.qti.diaghal@1.0",
 	owner: "xiaomi",
 	strip: {
@@ -23514,7 +23548,7 @@ cc_prebuilt_binary {
 	target: {
 		android_arm64: {
 			srcs: ["proprietary/vendor/bin/hw/android.hardware.media.c2-mi-service"],
-			shared_libs: ["android.hardware.media.c2-V1-ndk", "libcodec2_aidl", "server_configurable_flags", "libaconfig_storage_read_api_cc", "libbase", "liblog", "libcodec2", "libcodec2_hal_common", "libutils", "android.hardware.media.c2@1.0", "android.hardware.media.c2@1.1", "android.hardware.media.c2@1.2", "libcodec2_hidl@1.0", "libcodec2_hidl@1.1", "libcodec2_hidl@1.2", "libcodec2_vndk", "libhidlbase", "libbinder", "libbinder_ndk", "libcodec2_store_mi", "libc++", "libc", "libm", "libdl", ],
+			shared_libs: ["android.hardware.media.c2-V1-ndk", "libcodec2_aidl_prebuilt", "server_configurable_flags", "libaconfig_storage_read_api_cc", "libbase", "liblog", "libcodec2", "libcodec2_hal_common", "libutils", "android.hardware.media.c2@1.0", "android.hardware.media.c2@1.1", "android.hardware.media.c2@1.2", "libcodec2_hidl@1.0", "libcodec2_hidl@1.1", "libcodec2_hidl@1.2", "libcodec2_vndk", "libhidlbase", "libbinder", "libbinder_ndk", "libcodec2_store_mi", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -23604,7 +23638,7 @@ cc_prebuilt_binary {
 	target: {
 		android_arm64: {
 			srcs: ["proprietary/vendor/bin/hw/vendor.dolby.media.c2-default-service-dax"],
-			shared_libs: ["android.hardware.media.c2-V1-ndk", "libbinder_ndk", "libcodec2_aidl", "server_configurable_flags", "libaconfig_storage_read_api_cc", "libbase", "liblog", "libcodec2", "libcodec2_hal_common", "libutils", "android.hardware.media.c2@1.0", "android.hardware.media.c2@1.1", "android.hardware.media.c2@1.2", "libcodec2_hidl@1.0", "libcodec2_hidl@1.1", "libcodec2_hidl@1.2", "libcodec2_vndk", "libhidlbase", "libmisight", "libavservices_minijail", "libbinder", "libcodec2_store_dolby", "libc++", "libc", "libm", "libdl", ],
+			shared_libs: ["android.hardware.media.c2-V1-ndk", "libbinder_ndk", "libcodec2_aidl_prebuilt", "server_configurable_flags", "libaconfig_storage_read_api_cc", "libbase", "liblog", "libcodec2", "libcodec2_hal_common", "libutils", "android.hardware.media.c2@1.0", "android.hardware.media.c2@1.1", "android.hardware.media.c2@1.2", "libcodec2_hidl@1.0", "libcodec2_hidl@1.1", "libcodec2_hidl@1.2", "libcodec2_vndk", "libhidlbase", "libmisight", "libavservices_minijail", "libbinder", "libcodec2_store_dolby", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -23784,7 +23818,7 @@ cc_prebuilt_binary {
 	target: {
 		android_arm64: {
 			srcs: ["proprietary/vendor/bin/hw/vendor.qti.media.c2@1.0-service"],
-			shared_libs: ["server_configurable_flags", "libaconfig_storage_read_api_cc", "libbase", "libcodec2", "libcodec2_hal_common", "libcodec2_aidl", "libutils", "libcutils", "liblog", "libcodec2_vndk", "android.hardware.media.c2-V1-ndk", "libavservices_minijail", "libbinder", "libbinder_ndk", "libhwbinder", "libvndksupport", "libc++", "libc", "libm", "libdl", ],
+			shared_libs: ["server_configurable_flags", "libaconfig_storage_read_api_cc", "libbase", "libcodec2", "libcodec2_hal_common", "libcodec2_aidl_prebuilt", "libutils", "libcutils", "liblog", "libcodec2_vndk", "android.hardware.media.c2-V1-ndk", "libavservices_minijail", "libbinder", "libbinder_ndk", "libhwbinder", "libvndksupport", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -23802,7 +23836,7 @@ cc_prebuilt_binary {
 	target: {
 		android_arm64: {
 			srcs: ["proprietary/vendor/bin/hw/vendor.qti.media.c2audio@1.0-service"],
-			shared_libs: ["server_configurable_flags", "libaconfig_storage_read_api_cc", "libbase", "libcodec2", "libcodec2_hal_common", "libcodec2_vndk", "android.hardware.media.c2-V1-ndk", "libbinder_ndk", "libcodec2_aidl", "libutils", "libcutils", "liblog", "libavservices_minijail", "libbinder", "libvndksupport", "libc++", "libc", "libm", "libdl", ],
+			shared_libs: ["server_configurable_flags", "libaconfig_storage_read_api_cc", "libbase", "libcodec2", "libcodec2_hal_common", "libcodec2_vndk", "android.hardware.media.c2-V1-ndk", "libbinder_ndk", "libcodec2_aidl_prebuilt", "libutils", "libcutils", "liblog", "libavservices_minijail", "libbinder", "libvndksupport", "libc++", "libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -24709,6 +24743,23 @@ cc_prebuilt_binary {
 	},
 	prefer: true,
 	soc_specific: true,
+}
+
+cc_prebuilt_binary {
+	name: "imsvtdaemon",
+	owner: "xiaomi",
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system_ext/bin/imsvtdaemon"],
+			shared_libs: ["liblog", "libcutils", "libdiag_system", "libutils", "libbinder_ndk", "libbinder", "vendor.qti.ImsVtService-ndk", "libavservices_minijail", "libnativewindow", "libgui", "lib-imsvt", "lib-imsvideocodec", "libmediandk", "libdmabufheap", "lib-imsvtutils", "libandroid", "libc++", "libc", "libm", "libdl", ],
+		},
+	},
+	compile_multilib: "64",
+	strip: {
+		none: true,
+	},
+	prefer: true,
+	system_ext_specific: true,
 }
 
 cc_prebuilt_binary {
