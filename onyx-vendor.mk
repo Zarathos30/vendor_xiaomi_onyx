@@ -1950,7 +1950,6 @@ PRODUCT_PACKAGES += \
     libcneapiclient \
     libcneoplookup \
     libcneqmiutils \
-    libcodec2_aidl_prebuilt \
     libcodec2_soft_ac4dec \
     libcodec2_soft_aihc_dec \
     libcodec2_soft_aihc_enc \
