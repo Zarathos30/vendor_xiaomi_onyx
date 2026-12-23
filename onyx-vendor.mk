@@ -1022,7 +1022,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/onyx/proprietary/system_ext/etc/sysconfig/qti_telephony_system_packages_config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_telephony_system_packages_config.xml \
     vendor/xiaomi/onyx/proprietary/system_ext/etc/sysconfig/qti_whitelist_system_ext.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_whitelist_system_ext.xml \
     vendor/xiaomi/onyx/proprietary/system_ext/etc/wfdconfigsink.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/wfdconfigsink.xml \
-    vendor/xiaomi/onyx/proprietary/vendor/etc/ASR_binary/Whisper/libQnnHtpV79Skel.so:$(TARGET_COPY_OUT_VENDOR)/etc/ASR_binary/Whisper/libQnnHtpV79Skel.so \
     vendor/xiaomi/onyx/proprietary/vendor/etc/ASR_binary/Whisper/speech_float.eai:$(TARGET_COPY_OUT_VENDOR)/etc/ASR_binary/Whisper/speech_float.eai \
     vendor/xiaomi/onyx/proprietary/vendor/etc/acdbdata/haptics_data/click.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/click.pcm \
     vendor/xiaomi/onyx/proprietary/vendor/etc/acdbdata/haptics_data/double_click.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/double_click.pcm \
@@ -1766,7 +1765,6 @@ PRODUCT_PACKAGES += \
     libEseUtils \
     libaudiocorehal.default \
     libaudiocorehal.qti \
-    libaudioeffecthal.qti \
     libqtigatekeeper \
     mbedtls_qti \
     vendor.qti.hardware.alarm-impl \
@@ -1820,32 +1818,21 @@ PRODUCT_PACKAGES += \
     libOpenCL \
     libOpenCL_adreno \
     libPeripheralStateUtils \
-    libPlatformValidatorShared \
     libQSEEComAPI \
     libQcelp13SwCodec \
-    libQnnChrometraceProfilingReader \
     libQnnCpu \
     libQnnDsp \
-    libQnnDspNetRunExtensions \
     libQnnGenAiTransformer \
     libQnnGenAiTransformerCpuOpPkg \
     libQnnGenAiTransformerModel \
     libQnnGpu \
-    libQnnGpuNetRunExtensions \
-    libQnnGpuProfilingReader \
     libQnnHta \
-    libQnnHtaNetRunExtensions \
     libQnnHtp \
-    libQnnHtpNetRunExtensions \
-    libQnnHtpOptraceProfilingReader \
     libQnnHtpPrepare \
-    libQnnHtpProfilingReader \
     libQnnHtpV73CalculatorStub \
     libQnnHtpV73Stub \
     libQnnIr \
-    libQnnJsonProfilingReader \
     libQnnLpai \
-    libQnnLpaiNetRunExtensions \
     libQnnModelDlc \
     vendor_lib_rfsa_adsp_libQnnSaver_so \
     libQnnSystem \
@@ -2178,7 +2165,6 @@ PRODUCT_PACKAGES += \
     libops \
     libos \
     libpal_net_if \
-    libpalclient \
     libpdmapper \
     libpdnotifier \
     libperfconfig \
@@ -2450,7 +2436,6 @@ PRODUCT_PACKAGES += \
     libvpp_gfrc_networks \
     libvpp_svc_skel \
     libvpp_vqa_networks \
-    libvpt_action_recognition \
     libworker_pool \
     sensors.qsh \
     libdlbvolaidl \
@@ -2625,7 +2610,6 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libCalculator_skel_so \
     vendor_lib_rfsa_adsp_libDspIOProxy_skel_so \
     vendor_lib_rfsa_adsp_libQnnHtpV73_so \
-    vendor_lib_rfsa_adsp_libQnnHtpV73QemuDriver_so \
     vendor_lib_rfsa_adsp_libQnnHtpV73Skel_so \
     libQnnSaver \
     vendor_lib_rfsa_adsp_libSnpeHtpV73Skel_so \
@@ -2639,7 +2623,6 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libmialgo_basic_cdsp_skel_so \
     vendor_lib_rfsa_adsp_libmialgo_rfs_cdsp_skel_so \
     vendor_lib_rfsa_adsp_libmlawbpostproc_dsp_skel_so \
-    vendor_lib_rfsa_adsp_libtracker_6dof_skel_8450_so \
     vendor_lib_rfsa_adsp_nearby_napp_header \
     vendor_lib_rfsa_adsp_nearby_so \
     lib-imsvideocodec \

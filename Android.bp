@@ -3761,25 +3761,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libaudioeffecthal.qti",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/hw/libaudioeffecthal.qti.so"],
-		},
-	},
-	compile_multilib: "64",
-	check_elf_files: false,
-	relative_install_path: "hw",
-	prefer: true,
-	soc_specific: true,
-	required: ["audioeffectservice_qti.xml"],
-}
-
-cc_prebuilt_library_shared {
 	name: "libqtigatekeeper",
 	owner: "xiaomi",
 	strip: {
@@ -4694,23 +4675,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libPlatformValidatorShared",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libPlatformValidatorShared.so"],
-			shared_libs: ["libc", "libm", "libdl", "libEGL", "libGLESv2", "liblog", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libQSEEComAPI",
 	owner: "xiaomi",
 	strip: {
@@ -4745,23 +4709,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libQnnChrometraceProfilingReader",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libQnnChrometraceProfilingReader.so"],
-			shared_libs: ["libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libQnnCpu",
 	owner: "xiaomi",
 	strip: {
@@ -4787,23 +4734,6 @@ cc_prebuilt_library_shared {
 	target: {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/libQnnDsp.so"],
-			shared_libs: ["libc", "libm", "libdl", "liblog", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libQnnDspNetRunExtensions",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libQnnDspNetRunExtensions.so"],
 			shared_libs: ["libc", "libm", "libdl", "liblog", ],
 		},
 	},
@@ -4881,40 +4811,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libQnnGpuNetRunExtensions",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libQnnGpuNetRunExtensions.so"],
-			shared_libs: ["libc", "libm", "libdl", "liblog", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libQnnGpuProfilingReader",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libQnnGpuProfilingReader.so"],
-			shared_libs: ["libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libQnnHta",
 	owner: "xiaomi",
 	strip: {
@@ -4923,23 +4819,6 @@ cc_prebuilt_library_shared {
 	target: {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/libQnnHta.so"],
-			shared_libs: ["libc", "libm", "libdl", "liblog", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libQnnHtaNetRunExtensions",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libQnnHtaNetRunExtensions.so"],
 			shared_libs: ["libc", "libm", "libdl", "liblog", ],
 		},
 	},
@@ -4966,40 +4845,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libQnnHtpNetRunExtensions",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libQnnHtpNetRunExtensions.so"],
-			shared_libs: ["libc", "libm", "libdl", "liblog", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libQnnHtpOptraceProfilingReader",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libQnnHtpOptraceProfilingReader.so"],
-			shared_libs: ["libc", "libm", "libdl", "liblog", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libQnnHtpPrepare",
 	owner: "xiaomi",
 	strip: {
@@ -5009,23 +4854,6 @@ cc_prebuilt_library_shared {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/libQnnHtpPrepare.so"],
 			shared_libs: ["libc", "libm", "libdl", "liblog", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libQnnHtpProfilingReader",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libQnnHtpProfilingReader.so"],
-			shared_libs: ["libc", "libm", "libdl", ],
 		},
 	},
 	compile_multilib: "64",
@@ -5085,23 +4913,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libQnnJsonProfilingReader",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libQnnJsonProfilingReader.so"],
-			shared_libs: ["libc", "libm", "libdl", "liblog", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libQnnLpai",
 	owner: "xiaomi",
 	strip: {
@@ -5110,23 +4921,6 @@ cc_prebuilt_library_shared {
 	target: {
 		android_arm64: {
 			srcs: ["proprietary/vendor/lib64/libQnnLpai.so"],
-			shared_libs: ["libc", "libm", "libdl", "liblog", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-	name: "libQnnLpaiNetRunExtensions",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libQnnLpaiNetRunExtensions.so"],
 			shared_libs: ["libc", "libm", "libdl", "liblog", ],
 		},
 	},
@@ -10780,23 +10574,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libpalclient",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/libpalclient.so"],
-			shared_libs: ["liblog", "libcutils", "libutils", "vendor.qti.hardware.pal-V1-ndk", "libfmq", "libbinder_ndk", "libc++", "libc", "libm", "libdl", ],
-		},
-	},
-	compile_multilib: "64",
-	prefer: true,
-	soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
 	name: "libpdmapper",
 	owner: "xiaomi",
 	strip: {
@@ -15428,24 +15205,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libvpt_action_recognition",
-	owner: "xiaomi",
-	strip: {
-		none: true,
-	},
-	target: {
-		android_arm64: {
-			srcs: ["proprietary/vendor/lib64/rfs/dsp/libvpt_action_recognition.so"],
-		},
-	},
-	compile_multilib: "64",
-	relative_install_path: "rfs/dsp",
-	prefer: true,
-	soc_specific: true,
-	check_elf_files: false,
-}
-
-cc_prebuilt_library_shared {
 	name: "libworker_pool",
 	owner: "xiaomi",
 	strip: {
@@ -18371,15 +18130,6 @@ prebuilt_rfsa {
 }
 
 prebuilt_rfsa {
-	name: "vendor_lib_rfsa_adsp_libQnnHtpV73QemuDriver_so",
-	filename: "libQnnHtpV73QemuDriver.so",
-	owner: "xiaomi",
-	src: "proprietary/vendor/lib/rfsa/adsp/libQnnHtpV73QemuDriver.so",
-	relative_install_path: "adsp",
-	soc_specific: true,
-}
-
-prebuilt_rfsa {
 	name: "vendor_lib_rfsa_adsp_libQnnHtpV73Skel_so",
 	filename: "libQnnHtpV73Skel.so",
 	owner: "xiaomi",
@@ -18492,15 +18242,6 @@ prebuilt_rfsa {
 	filename: "libmlawbpostproc_dsp_skel.so",
 	owner: "xiaomi",
 	src: "proprietary/vendor/lib/rfsa/adsp/libmlawbpostproc_dsp_skel.so",
-	relative_install_path: "adsp",
-	soc_specific: true,
-}
-
-prebuilt_rfsa {
-	name: "vendor_lib_rfsa_adsp_libtracker_6dof_skel_8450_so",
-	filename: "libtracker_6dof_skel_8450.so",
-	owner: "xiaomi",
-	src: "proprietary/vendor/lib/rfsa/adsp/libtracker_6dof_skel_8450.so",
 	relative_install_path: "adsp",
 	soc_specific: true,
 }
